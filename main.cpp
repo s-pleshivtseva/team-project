@@ -4,11 +4,11 @@
 #include <windows.h>
 
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
-// #include "pleshivtseva.h"
+#include "pleshivtseva.h"
 // #include "glugovskaya.h"
 // #include "pradchenko.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
-
+    
 using namespace std;
 
 int main() {
@@ -17,6 +17,9 @@ int main() {
     do {
         cout << "\n=== Командный проект: сборник расчётов ===\n";
         // === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
+        cout << "1. Путь (s = v * t)\n";
+        cout << "2. Скорость (v = s / t)\n";
+        cout << "3. Время движения (t = s / v)\n";
         // === КОНЕЦ БЛОКА МЕНЮ ===
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
@@ -24,6 +27,29 @@ int main() {
 
         switch (choice) {
             // === БЛОК ОБРАБОТКИ: каждый участник добавляет свои case ===
+            case 1: {
+                double v, t;
+                cout << "Введите скорость v и время t: ";
+                cin >> v >> t;
+                cout << "Путь = " << distance(v, t) << "\n";
+                break;
+            }
+            case 2: {
+                double s, t;
+                cout << "Введите путь s и время t: ";
+                cin >> s >> t;
+                if (t == 0) cout << "Ошибка: время не может быть равно нулю.\n";
+                else cout << "Скорость = " << speed(s, t) << "\n";
+                break;
+            }
+            case 3: {
+                double s, v;
+                cout << "Введите путь s и скорость v: ";
+                cin >> s >> v;
+                if (v == 0) cout << "Ошибка: скорость не может быть равна нулю.\n";
+                else cout << "Время = " << travelTime(s, v) << "\n";
+                break;
+            }
             // === КОНЕЦ БЛОКА ОБРАБОТКИ ===
             case 0:
                 cout << "Работа завершена.\n";
