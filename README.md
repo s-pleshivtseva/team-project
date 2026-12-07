@@ -13,6 +13,6 @@
 ## Сборка и запуск
 
 ```bash
-g++ main.cpp pleshivtseva.cpp familia1.cpp familia2.cpp -o app
+g++ main.cpp pleshivtseva.cpp glugovskaya.cpp pradchenko.cpp -o app
 ./app
 ```
