@@ -5,7 +5,7 @@
 
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
 #include "pleshivtseva.h"
-// #include "glugovskaya.h"
+#include "glugovskaya.h"
 // #include "pradchenko.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
     
@@ -20,6 +20,11 @@ int main() {
         cout << "1. Путь (s = v * t)\n";
         cout << "2. Скорость (v = s / t)\n";
         cout << "3. Время движения (t = s / v)\n";
+
+	cout << "4. Площадь равностороннего треугольника\n";
+        cout << "5. Периметр равностороннего треугольника\n";
+        cout << "6. Высота равностороннего треугольника\n";
+
         // === КОНЕЦ БЛОКА МЕНЮ ===
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
@@ -48,6 +53,30 @@ int main() {
                 cin >> s >> v;
                 if (v == 0) cout << "Ошибка: скорость не может быть равна нулю.\n";
                 else cout << "Время = " << travelTime(s, v) << "\n";
+                break;
+            }
+case 4: {
+                double a;
+                cout << "Введите сторону a: ";
+                cin >> a;
+                if (a <= 0) cout << "Ошибка: сторона должна быть > 0\n";
+                else cout << "Площадь: " << equilateralArea(a) << "\n";
+                break;
+            }
+            case 5: {
+                double a;
+                cout << "Введите сторону a: ";
+                cin >> a;
+                if (a <= 0) cout << "Ошибка: сторона должна быть > 0\n";
+                else cout << "Периметр: " << equilateralPerimeter(a) << "\n";
+                break;
+            }
+            case 6: {
+                double a;
+                cout << "Введите сторону a: ";
+                cin >> a;
+                if (a <= 0) cout << "Ошибка: сторона должна быть > 0\n";
+                else cout << "Высота: " << equilateralHeight(a) << "\n";
                 break;
             }
             // === КОНЕЦ БЛОКА ОБРАБОТКИ ===
